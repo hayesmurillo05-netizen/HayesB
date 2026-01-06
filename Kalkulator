@@ -1,0 +1,22 @@
+import random
+
+def tambah(x, y):
+    hasil = x + y
+    kata = random.choice(["Wah, makin banyak!", "Hoki!", "Mantap!"])
+    return hasil, kata
+
+def kurang(x, y):
+    hasil = x - y
+    kata = random.choice(["Hmm, kurang...", "Oke deh!", "Gak papa!"])
+    return hasil, kata
+
+def kali(x, y):
+    hasil = x * y
+    kata = random.choice(["Wah, gede banget!", "Liar!", "Mantap!"])
+    return hasil, kata
+
+def bagi(x, y):
+    if y == 0:
+        return "Gak bisa bagi 0, bro!", "Hati-hati!"
+    hasil = x / y
+    kata
